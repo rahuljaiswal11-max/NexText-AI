@@ -1,69 +1,66 @@
 # NexText-AI
+
 ### Multilingual SMS Spam Detection System
 
-NexText-AI is a machine-learning-based SMS spam detection system designed to classify messages as **Spam** or **Ham (Genuine)**. It supports English, Hindi and Hinglish message patterns and provides an interactive Streamlit dashboard for message analysis and feedback.
+NexText-AI is a machine learning-based application that detects spam and legitimate SMS messages. It supports English, Hindi, and Hinglish text through a Streamlit dashboard.
 
 ## Features
 
-- SMS classification: Spam or Ham.
-- Multilingual message detection support.
-- TF-IDF text feature extraction.
-- Multinomial Naive Bayes classification.
-- Prediction confidence and probability display.
-- Feedback collection to record corrected predictions.
-- SQLite database for prediction and feedback history.
-- Interactive Streamlit dashboard.
-- Charts and analytics for prediction history.
-- CSV export support.
-- Automated tests using pytest.
+- Multilingual SMS spam detection
+- English, Hindi, and Hinglish message support
+- Spam and Ham classification
+- Prediction confidence and probability scores
+- Feedback collection for predictions
+- Prediction history and analytics dashboard
+- SQLite database integration
 
-## Technologies Used
+## Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| Python 3.11 | Core programming |
-| Pandas | Data processing |
-| Scikit-learn | Machine learning |
-| TF-IDF | Text feature extraction |
-| Multinomial Naive Bayes | Classification |
-| Streamlit | Web dashboard |
-| Plotly | Interactive charts |
-| SQLite | Database |
-| Pytest | Automated testing |
+- **Language:** Python
+- **Frontend:** Streamlit
+- **Machine Learning:** Scikit-learn
+- **Data Processing:** Pandas, NumPy
+- **Visualization:** Plotly, Matplotlib
+- **Database:** SQLite
+- **Model Storage:** Joblib
+
+## Model Performance
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 97.25% |
+| Spam Precision | 95.08% |
+| Spam Recall | 83.45% |
+| Spam F1-score | 88.89% |
+
+*Note: These are results from the current test split. English data dominates the evaluation, and the non-English test samples are limited. Further real-world multilingual validation is required.*
 
 ## Project Structure
 
 ```text
 NexText-AI/
+├── app/
+│   └── dashboard.py
 ├── data/
 │   ├── raw/
 │   ├── processed/
-│   ├── multilingual/
-│   └── nextext.db
+│   └── multilingual/
 ├── models/
+│   ├── spam_model_multilingual.pkl
+│   └── spam_vectorizer_multilingual.pkl
 ├── src/
-│   ├── preprocessing.py
-│   ├── model_training.py
-│   ├── model_training_multilingual.py
-│   ├── prediction_engine.py
-│   ├── predict_sms.py
-│   ├── predict_multilingual.py
-│   └── database.py
-├── app/
-│   ├── dashboard.py
-│   └── dashboard_backup.py
 ├── tests/
 ├── reports/
-├── README.md
-└── requirements.txt
+├── requirements.txt
+└── README.md
 ```
 
-## Installation
+## Installation and Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rahuljaiswal11-max/NexText-AI.git
 cd NexText-AI
 ```
 
@@ -75,7 +72,7 @@ python -m venv venv
 
 ### 3. Activate the environment
 
-Windows PowerShell:
+**Windows PowerShell:**
 
 ```powershell
 .\venv\Scripts\Activate.ps1
@@ -87,68 +84,43 @@ Windows PowerShell:
 python -m pip install -r requirements.txt
 ```
 
-## Run the Application
-
-Start the Streamlit dashboard:
+### 5. Run the application
 
 ```bash
 python -m streamlit run app/dashboard.py
 ```
 
-## Model Performance
+## Live Demo
 
-Latest multilingual model evaluation:
+[Open NexText-AI Live Demo](https://nextext-ai.onrender.com)
 
-| Metric | Result |
-|---|---:|
-| Accuracy | 97.25% |
-| Spam Precision | 95.08% |
-| Spam Recall | 83.45% |
-| Spam F1-score | 88.89% |
+## GitHub Repository
 
-**Important:** These results come from the current evaluation split. Most evaluation examples are English messages; the Hindi and Hinglish test samples are very small, and some multilingual examples are synthetic. These metrics should not be interpreted as proof of production-level multilingual accuracy.
+[View Source Code](https://github.com/rahuljaiswal11-max/NexText-AI)
 
 ## Testing
 
-Run the automated test suite:
+Run the project test suite:
 
 ```bash
 python -m pytest -v
 ```
 
-Latest test result:
-
-**20 tests passed.**
-
-## Database
-
-NexText-AI uses SQLite to store:
-
-- Prediction history
-- Predicted labels
-- Prediction confidence
-- User feedback
-- Corrected labels
-
 ## Limitations
 
-- Multilingual performance requires further testing with larger, independently verified datasets.
-- Model confidence is a probability estimate, not a guarantee of correctness.
-- Synthetic training examples may not represent real-world SMS patterns.
-- Real-time incoming SMS integration requires platform-specific permissions and implementation.
+- Non-English training and evaluation data are limited.
+- Some multilingual training examples are synthetic.
+- The current model is a demonstration project and should not be treated as a production-grade SMS security system.
+- The free hosting environment may restart, and local SQLite history may not persist after restarts.
 
 ## Future Improvements
 
-- Expand verified Hindi and Hinglish datasets.
-- Improve detection of phishing and fraudulent messages.
-- Add Android real-time SMS integration.
-- Improve low-confidence and unfamiliar-message detection.
-- Add model evaluation across individual languages.
+- Expand real-world Hindi and Hinglish datasets.
+- Improve multilingual model performance.
+- Add more detailed analytics.
+- Explore Android integration.
+- Improve feedback-based model evaluation.
 
-## Author
+---
 
-**Rahul**
-
-## Disclaimer
-
-NexText-AI is an educational machine learning project. It should be used as an assistance tool and not as the sole basis for deciding whether a message is safe.
+**NexText-AI** — Making SMS communication safer with Machine Learning.
