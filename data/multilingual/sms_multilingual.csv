@@ -1,0 +1,32 @@
+
+message,label,language
+"Congratulations! You have won a free prize. Call now.",spam,English
+"URGENT! Claim your free reward today.",spam,English
+"Your bank account is blocked. Click this link now.",spam,English
+"Win a free iPhone. Send your details immediately.",spam,English
+"Congratulations! You won a lottery. Claim now.",spam,English
+"Your package is ready for delivery.",ham,English
+"Hey, are you coming to college today?",ham,English
+"I will call you after some time.",ham,English
+"Please send me the assignment.",ham,English
+"Happy birthday! Have a great day.",ham,English
+"आपका बैंक खाता बंद हो जाएगा। अभी लिंक पर क्लिक करें।",spam,Hindi
+"आपने इनाम जीता है। अभी दावा करें।",spam,Hindi
+"अपना OTP तुरंत भेजें और इनाम पाएं।",spam,Hindi
+"मुफ्त रिचार्ज पाने के लिए यहां क्लिक करें।",spam,Hindi
+"आपका लोन मंजूर हो गया है। अभी संपर्क करें।",spam,Hindi
+"मैं कल कॉलेज आऊंगा।",ham,Hindi
+"आप कैसे हैं? सब ठीक है?",ham,Hindi
+"मुझे अपना होमवर्क भेज देना।",ham,Hindi
+"आज शाम को मिलते हैं।",ham,Hindi
+"मुझे थोड़ी देर में फोन करना।",ham,Hindi
+"Aapka bank account block ho jayega, abhi link par click karo.",spam,Hinglish
+"Free recharge jeetne ke liye abhi click karo.",spam,Hinglish
+"Aap lottery jeet gaye hain, prize claim karo.",spam,Hinglish
+"Apna OTP bhejo aur cash reward pao.",spam,Hinglish
+"Congratulations bhai, free gift lene ke liye link kholo.",spam,Hinglish
+"Bhai kal college kitne baje aana hai?",ham,Hinglish
+"Main ghar pahunch gaya hu.",ham,Hinglish
+"Assignment complete hua kya?",ham,Hinglish
+"Kal gym chalna hai kya?",ham,Hinglish
+"Mujhe baad mein call kar dena.",ham,Hinglish

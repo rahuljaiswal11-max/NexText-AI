@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Local database
+data/nextext.db
+
+# Generated model files
+models/*.pkl
+models/*.npz
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+!models/spam_model_multilingual.pkl
+!models/spam_vectorizer_multilingual.pkl
+data/raw/
+# Backup files
+requirements_backup.txt
+app/dashboard_backup.py
+src/predict_multilingual_backup.py
+
+data/multilingual/verified_feedback.csv
